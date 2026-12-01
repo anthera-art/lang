@@ -3,137 +3,1371 @@ msgstr ""
 "POT-Creation-Date: 2026-12-01 22:32+0000\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: @lingui/cli\n"
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:15
+msgid "{user} replied to your comment"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:17
+msgid "{user} replied to a comment"
+msgstr ""
+
+#: frontend/src/js/utils/NotificationTypes.js:24
+#: frontend/src/js/elements/image-gallery-v3/themes/ig3-draftsItem.js:98
+#: views/post/types/image.php:100 views/post/types/text.php:29
+#: views/post/types/text.php:39
+msgid "Comments"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:25
+msgid "Comments on your posts, profile and characters"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:30
+msgid "{user} commented on your post"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:30
+#: frontend/src/js/utils/NotificationTypes.js:32
+#: frontend/src/js/utils/NotificationTypes.js:44
+#: frontend/src/js/utils/NotificationTypes.js:64
+#: frontend/src/js/utils/NotificationTypes.js:76
+#: frontend/src/js/utils/NotificationTypes.js:86
+#: frontend/src/js/utils/NotificationTypes.js:96
+msgid "{title}"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:31
+msgid "{user} commented on your profile"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:32
+msgid "{user} commented on your character"
+msgstr ""
+
+#: frontend/src/js/utils/NotificationTypes.js:36
+#: frontend/src/js/react/components/islands/Forum/ForumCategory.jsx:116
+msgid "Replies"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:37
+msgid "Replies to your comments"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:42
+#: frontend/src/js/utils/NotificationTypes.js:74
+msgid "on {title}"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:43
+#: frontend/src/js/utils/NotificationTypes.js:75
+msgid "on {titlePossessive} profile"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:48
+msgid "Follows"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:49
+msgid "Someone followed you"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:54
+msgid "{user} followed you"
+msgstr ""
+
+#: frontend/src/js/utils/NotificationTypes.js:58
+#: frontend/src/js/elements/image-gallery-v3/themes/ig3-draftsItem.js:97
+#: frontend/src/js/utils/folderSorting.js:13
+#: frontend/src/js/utils/gallerySettingElements.js:14 views/post/sidebar.php:30
+#: views/user.php:223
+msgid "Stars"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:59
+msgid "Stars on your posts"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:64
+msgid "{user} starred your post"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:68
+msgid "Comment stars"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:69
+msgid "Stars on your comments"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:74
+#: frontend/src/js/utils/NotificationTypes.js:75
+#: frontend/src/js/utils/NotificationTypes.js:76
+msgid "{user} starred your comment"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:80
+msgid "Post invites"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:81
+msgid "Someone invited you to be an author on their post"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:86
+msgid "{user} invited you to a post"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:90
+msgid "Accepted invites"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:91
+msgid "Someone accepted your post invite"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:96
+msgid "{user} accepted your invite"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: frontend/src/js/utils/NotificationTypes.js:175
+msgid "Unknown notification {type}"
+msgstr ""
 
 #: views/home.php:234
 msgid ":3"
 msgstr ""
 
-#: views/user.php:286
-msgid "{count, plural, =0 {no followers} one {<0>#</0> follower} other {<0>#</0> followers}}"
+#: frontend/src/js/elements/image-drag-area.js:81
+msgid "\"{fileName}\" isn't a supported file type"
 msgstr ""
 
-#: views/user.php:294
+#: php/Data/CharacterRefsheets.php:151
+msgid "\"{hex}\" isn't a valid colour."
+msgstr ""
+
+#: php/Data/Character.php:270 php/Data/Character.php:280
+msgid "\"{name}\" couldn't be read."
+msgstr ""
+
+#: php/Data/Character.php:251
+msgid "\"{name}\" has a trait type that doesn't exist."
+msgstr ""
+
+#: php/Data/Character.php:298 php/Data/Character.php:299
+msgid "\"{name}\" has an icon that couldn't be found."
+msgstr ""
+
+#: php/Data/Character.php:284
+msgid "\"{name}\" has to be between 0 and {max}."
+msgstr ""
+
+#: php/Data/Character.php:265
+msgid "\"{name}\" is too long (4096 characters maximum)."
+msgstr ""
+
+#: php/Data/Character.php:268
+msgid "\"{name}\" needs a colour like #9b5de5."
+msgstr ""
+
+#: php/Data/Character.php:283
+msgid "\"{name}\" needs an \"out of\" between 1 and 100."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPage.jsx:123
+msgid "(by <0>{userName}</0>)"
+msgstr ""
+
+#. placeholder {0}: item.Count
+#: frontend/src/js/elements/gallery-query-input.js:236
+msgid "{0, plural, one {# post} other {# posts}}"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:483
+msgid "{characterName}'s Questionaire"
+msgstr ""
+
+#: views/user.php:290
+msgid ""
+"{count, plural, =0 {no followers} one {<0>#</0> follower} other {<0>#</0> "
+"followers}}"
+msgstr ""
+
+#: views/user.php:298
 msgid "{count, plural, =0 {no following} other {<0>#</0> following}}"
 msgstr ""
 
-#: views/user.php:553
+#: views/wiki/home.php:43
+msgid "{count, plural, one {# page} other {# pages}}"
+msgstr ""
+
+#: frontend/src/js/elements/tag-input.js:222 views/user.php:477
+msgid "{count, plural, one {# post} other {# posts}}"
+msgstr ""
+
+#: frontend/src/js/elements/item-picker.js:213
+msgid "{count} selected"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumPost.jsx:71
+msgid "{creatorName}'s post"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:397
+msgid "{imageTotal, plural, one {# image} other {# images}}"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:331
+msgid "{itemCount, plural, one {# post} other {# posts}}"
+msgstr ""
+
+#: views/post.php:114
+msgid "{name} - by {authors}"
+msgstr ""
+
+#: views/user.php:22
+msgid "{name}'s Anthera profile (@{tag})"
+msgstr ""
+
+#: views/user.php:561
 msgid "{name}'s Characters"
 msgstr ""
 
-#: views/user.php:505
+#: views/user.php:513
 msgid "{name}'s Gallery"
 msgstr ""
 
-#: views/user.php:565
+#: views/user.php:216
+msgid "{name}'s Profile"
+msgstr ""
+
+#: views/user.php:573
 msgid "{name}'s Stars"
 msgstr ""
 
-#: views/user.php:533
+#: views/user.php:541
 msgid "{name}'s Uploads"
 msgstr ""
 
-#: views/home.php:26
-#: views/home.php:38
-#: views/home.php:63
+#: views/post/folderbars.php:16
+msgid "{pos} of {total}"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumPost.jsx:87
+#: frontend/src/js/react/components/islands/Forum/ForumThread.jsx:144
+msgid "{postCount, plural, one {# post} other {# posts}}"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:177
+msgid ""
+"{skippedCount, plural, one {You skipped # question, want to give it another "
+"go?} other {You skipped # questions, want to give them another go?}}"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:286
+msgid "{total} of {MAX_PINNED} pinned"
+msgstr ""
+
+#: frontend/src/js/views/settings/notifications.js:54
+msgid "{typeName} in app"
+msgstr ""
+
+#: frontend/src/js/views/settings/notifications.js:67
+msgid "{typeName} push"
+msgstr ""
+
+#: php/Data/Character.php:460
+msgid "{user}'s character - {character}"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPage.jsx:118
+msgid "{userName}'s characters"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterSidebar.jsx:72
+msgid "{userName}'s Characters"
+msgstr ""
+
+#: templates/page/lumen.php:58
+msgid ""
+"<0>{name}</0>'s portfolio was made using Anthera, join today to create your "
+"own and share your art with our community!"
+msgstr ""
+
+#: php/Data/CharacterRefsheets.php:84
+msgid "A character can have up to {count} refsheets."
+msgstr ""
+
+#: php/Data/Character.php:202
+msgid "A character can have up to {count} traits."
+msgstr ""
+
+#: php/Data/CharacterRefsheets.php:144
+msgid "A refsheet can have up to {count} colours."
+msgstr ""
+
+#: frontend/src/js/utils/folderSorting.js:32
+msgid "A to Z"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:103
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:462
+msgid "About"
+msgstr ""
+
+#: views/post/invitebar.php:10
+msgid "Accept Invite"
+msgstr ""
+
+#: frontend/src/js/views/post.js:494
+msgid "Accepting"
+msgstr ""
+
+#: views/settings.php:141
+msgid "Account Rating"
+msgstr ""
+
+#: views/settings.php:43
+msgid "Account Settings"
+msgstr ""
+
+#: frontend/src/js/elements/item-picker.js:58
+#: frontend/src/js/elements/item-picker.js:75
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:554
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:881
+msgid "Add"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:392
+msgid "Add {hex}"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:147
+msgid "Add a banner"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/Inputs/ImageEditor.jsx:327
+msgid "Add Another"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:542
+msgid "Add Character"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:384
+msgid "Add colour"
+msgstr ""
+
+#: frontend/src/js/elements/category-picker.js:54
+msgid "Add Content Labels"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:863
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1081
+msgid "Add External Author"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:216
+msgid "Add trait"
+msgstr ""
+
+#: templates/page/lumen.php:182 templates/page/lumen.php:246
+#: templates/page/lumen.php:497
+msgid "Admin"
+msgstr ""
+
+#: views/explore.php:47
+msgid "All the foxes!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:156
+msgid "All traits"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:466
+msgid "Also post to my gallery"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:482
+#: frontend/src/js/react/components/islands/Editor/Inputs/ImageEditor.jsx:83
+msgid "Alt Text"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:210
+msgid "Answer as {characterName}"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:449
+msgid "Answer more"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:439
+msgid "Answer random questions from the perspective of your character!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:484
+msgid "Answered this round"
+msgstr ""
+
+#: php/Data/CharacterQuestionaire.php:106
+msgid "Answers can be up to {count} characters."
+msgstr ""
+
+#: views/home.php:26 views/home.php:38 views/home.php:63
 msgid "Anthera / the fluffiest furry art site around"
 msgstr ""
 
+#: frontend/src/js/react/components/islands/Forum/ForumHome.jsx:61
+#: views/forum_home.php:2
+msgid "Anthera Forum"
+msgstr ""
+
+#: views/forum_category.php:9
+msgid "Anthera Forum / {name}"
+msgstr ""
+
+#: views/forum_thread.php:12
+msgid "Anthera Forum / {name} by {creator}"
+msgstr ""
+
 #: views/home.php:130
-msgid "Anthera is a new furry social site dedicated to sharing art, videos, and more!"
+msgid ""
+"Anthera is a new furry social site dedicated to sharing art, videos, and "
+"more!"
+msgstr ""
+
+#: php/Data/Wiki.php:91 php/Data/Wiki.php:106 views/wiki.php:55
+#: views/wiki/home.php:3
+msgid "Anthera Wiki"
+msgstr ""
+
+#: frontend/src/js/views/explore.js:82
+msgid "Any"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:262
+msgid "Are you sure you want to delete \"{name}\"?"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:260
+#: frontend/src/js/react/components/islands/Forum/ForumPost.jsx:49
+msgid "Are you sure you want to delete this post?"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1002
+msgid "Are you sure you want to remove {removeName} from this post?"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Folder/FolderReorder.jsx:163
+msgid "Arrange posts"
 msgstr ""
 
 #: variables.php:6
 msgid "Art"
 msgstr ""
 
+#: frontend/src/js/utils/folderSorting.js:38
+msgid "As arranged"
+msgstr ""
+
+#: views/user.php:321
+msgid ""
+"As you have {rating} content hidden, you cannot unblur the images on this "
+"page."
+msgstr ""
+
+#: frontend/src/js/utils/gallerySettingElements.js:39
+msgid "Ascending"
+msgstr ""
+
 #: views/home.php:145
 msgid "Ask questions, view changelogs, and chat with the community!"
 msgstr ""
 
+#: views/settings.php:285
+msgid "At the moment you can only have one anthera.me page."
+msgstr ""
+
+#: frontend/src/js/elements/image-drag-area.js:309
+msgid "audio"
+msgstr ""
+
+#: frontend/src/js/elements/image-drag-area.js:319
+msgid "Audio:"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:574
+#: frontend/src/js/react/components/islands/Editor/PostEditor.jsx:140
 #: views/post/sidebar.php:53
 msgid "Authors"
 msgstr ""
 
-#: views/user.php:365
+#: frontend/src/js/elements/handle-check.js:44
+#: frontend/src/js/elements/handle-check.js:101
+msgid "Available"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:531
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:546
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:830
+#: views/settings.php:70 views/wiki/page.php:3
+msgid "Back"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumCreateThread.jsx:60
+msgid "Back to category"
+msgstr ""
+
+#: frontend/src/js/react/components/elements/PanelLayout/PanelLayout.jsx:216
+msgid "Back to natural height"
+msgstr ""
+
+#: php/Data/Character.php:354 php/Data/Character.php:358
+msgid "Banners have to be a PNG or JPG."
+msgstr ""
+
+#: views/settings.php:258
+msgid "Basic Grid"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1157
+msgid "Before you can publish:"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:440
+msgid "Begin"
+msgstr ""
+
+#: views/user.php:373
 msgid "Bio"
 msgstr ""
 
-#: views/post/sidebar.php:103
-#: views/user.php:218
-#: views/user.php:414
+#: views/user.php:377
+msgid "Bio hidden due to your content warning settings"
+msgstr ""
+
+#: frontend/src/js/elements/tag-pill.js:43
+msgid "Block #{name}"
+msgstr ""
+
+#: frontend/src/js/elements/tag-pill.js:45
+msgid "Blocked {name}. You won't see this tag again."
+msgstr ""
+
+#: views/explore.php:53
+msgid "blue?"
+msgstr ""
+
+#: frontend/src/js/elements/tag-blacklist.js:39
+#: frontend/src/js/elements/user-rating-picker.js:180
+msgid "Blur"
+msgstr ""
+
+#: frontend/src/js/elements/tag-blacklist.js:47
+msgid "Blur this tag in results"
+msgstr ""
+
+#: frontend/src/js/elements/icon-picker.js:56
+msgid "Brands"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:188
+msgid "Bring back skipped questions"
+msgstr ""
+
+#: frontend/src/js/elements/tag-pill.js:40
+msgid "Browse #{name} posts"
+msgstr ""
+
+#: frontend/src/js/elements/tag-pill.js:42
+msgid "Browse #{name} posts from @{artist}"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:284
+msgid "Bug report sent!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:267
+msgid "by {authorNames}"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:550
+msgid ""
+"By adding this character, {ownerTag} will be invited as a guest author when "
+"you save this post!"
+msgstr ""
+
+#: views/settings.php:91
+msgid ""
+"By creating a template, you can define your tags, category, description, "
+"etc. in advance, and have it apply to posts you make automatically, allowing "
+"for editing beyond that."
+msgstr ""
+
+#: php/Data/Forum/ForumThread.php:46
+msgid "Can't post here"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:259
+#: frontend/src/js/elements/feedback-button.js:368
+#: frontend/src/js/elements/item-picker.js:127
+#: frontend/src/js/popups/charactor-creator.js:20
+#: frontend/src/js/popups/folder-creator.js:65
+#: frontend/src/js/react/components/islands/Character/CharacterPage.jsx:327
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:60
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:131
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:145
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:524
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:272
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:553
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:803
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:880
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:968
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1012
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1125
+#: frontend/src/js/react/components/islands/Editor/Inputs/ImageEditor.jsx:218
+#: frontend/src/js/react/components/islands/Folder/FolderReorder.jsx:167
+#: frontend/src/js/react/components/islands/Forum/ForumCreateThread.jsx:50
+#: frontend/src/js/react/components/islands/Forum/ForumPost.jsx:61
+#: frontend/src/js/react/components/islands/Forum/ForumPost.jsx:110
+#: frontend/src/js/views/settings.js:119 frontend/src/js/views/settings.js:170
+msgid "Cancel"
+msgstr ""
+
+#: frontend/src/js/elements/video-player.js:85
+#: frontend/src/js/elements/video-player.js:90
+msgid "Captions"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:453
+#: views/explore.php:24
+msgid "Category"
+msgstr ""
+
+#: views/forum_category.php:5 views/forum_create_post.php:5
+msgid "Category not found"
+msgstr ""
+
+#: frontend/src/js/views/settings.js:113
+msgid "Change account birth date"
+msgstr ""
+
+#: frontend/src/js/views/settings.js:161
+msgid "Change account handle"
+msgstr ""
+
+#: views/settings.php:273
+msgid "Change account settings"
+msgstr ""
+
+#: views/settings.php:270
+msgid "Change Birth Date"
+msgstr ""
+
+#: views/settings.php:269
+msgid "Change Handle"
+msgstr ""
+
+#: views/explore.php:21
+msgid "Change sort direction"
+msgstr ""
+
+#: frontend/src/js/views/settings.js:162
+msgid ""
+"Changing your handle will break all links to your profile and characters. Be "
+"warned!"
+msgstr ""
+
+#: views/character.php:5
+msgid "Character does not exist"
+msgstr ""
+
+#: frontend/src/js/popups/charactor-creator.js:16
+msgid "Character Name"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:438
+msgid "Character Questionaire"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/PostEditor.jsx:130
+#: frontend/src/js/react/components/islands/Editor/TemplateEditor.jsx:73
+#: views/post/sidebar.php:103 views/user.php:222 views/user.php:422
 msgid "Characters"
+msgstr ""
+
+#: frontend/src/js/views/post.js:328
+msgid "Check out this post from Anthera!"
 msgstr ""
 
 #: views/home.php:151
 msgid "Check up on features, FAQ, rules, and more!"
 msgstr ""
 
-#: templates/page/lumen.php:427
+#: frontend/src/js/elements/item-picker.js:126
+msgid "Clear"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:134
+msgid "Click again to delete forever"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:235
+msgid "Click here to view what information is sent."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/Inputs/ImageEditor.jsx:105
+msgid "Click to change thumbnail"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:75
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:80
+msgid "Click to copy"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:286
+#: frontend/src/js/elements/feedback-button.js:396
+#: frontend/src/js/react/components/islands/Character/CharacterSidebar.jsx:74
+#: frontend/src/js/react/components/islands/Editor/TemplateEditor.jsx:37
+msgid "Close"
+msgstr ""
+
+#: templates/page/lumen.php:494
+msgid "Close admin panel"
+msgstr ""
+
+#: templates/page/lumen.php:443
+msgid "Close content filter"
+msgstr ""
+
+#: templates/page/lumen.php:426
 msgid "Close language picker"
 msgstr ""
 
-#: views/post/types/image.php:100
-#: views/post/types/text.php:29
-#: views/post/types/text.php:39
-msgid "Comments"
+#: templates/page/lumen.php:403
+msgid "Close notifications"
 msgstr ""
 
-#: views/home.php:175
+#: frontend/src/js/react/components/islands/Character/CharacterSidebar.jsx:54
+#: frontend/src/js/react/components/islands/Character/CharacterSidebar.jsx:128
+msgid "Collapse"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:364
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:18
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:94
+msgid "Colour"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:564
+msgid "Colours"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:357
+msgid "Colours show up as swatches people can click to copy."
+msgstr ""
+
+#: views/user.php:358
+msgid "Comments hidden due to your content warning settings"
+msgstr ""
+
+#: templates/page/lumen.php:475 views/home.php:175
 msgid "Community Guidelines"
 msgstr ""
 
-#: views/home.php:176
+#: frontend/src/js/views/settings.js:32
+msgid "Connect your socials to Anthera!"
+msgstr ""
+
+#: frontend/src/js/views/settings.js:31 views/settings.php:34
+#: views/settings.php:169
+msgid "Connections"
+msgstr ""
+
+#: templates/page/lumen.php:478
+msgid "Contact"
+msgstr ""
+
+#: frontend/src/js/utils/rating.js:23
+msgid ""
+"Contains only mild or cartoonish violence and very light or implied sexual "
+"references."
+msgstr ""
+
+#: templates/page/lumen.php:189 templates/page/lumen.php:295
+#: templates/page/lumen.php:442
+msgid "Content filter"
+msgstr ""
+
+#: templates/page/lumen.php:476 views/home.php:176
 msgid "Content Rules"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:70
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:74
+msgid "Copied {hex}"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1021
+msgid "Copied invite link"
+msgstr ""
+
+#: frontend/src/js/views/post.js:336
+msgid "Copied link to clipboard!"
+msgstr ""
+
+#: frontend/src/js/elements/tag-input.js:103
+msgid "Copied tags to your clipboard"
+msgstr ""
+
+#: frontend/src/js/views/settings/invites.js:51
+msgid "Copied to clipboard"
+msgstr ""
+
+#: frontend/src/js/elements/tag-input.js:42
+msgid "Copy Tags"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/TemplateEditor.jsx:34
+msgid "Could not load this template"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/Inputs/VideoEditor.jsx:52
+msgid "Could not process this video"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:215
+msgid "Could not save your changes ({error})."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:205
+msgid "Could not save your changes, please try again."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:443
+msgid "Couldn't bring the skipped questions back."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:102
+msgid "Couldn't change the handle."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:72
+msgid "Couldn't copy that colour."
+msgstr ""
+
+#: frontend/src/js/views/post.js:340
+msgid "Couldn't copy the link."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:76
+msgid "Couldn't copy, it's {hex}"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:113
+msgid "Couldn't delete that answer."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:519
+msgid "Couldn't delete the refsheet."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:121
+msgid "Couldn't delete this character."
+msgstr ""
+
+#: frontend/src/js/elements/image-gallery-v3/ig3-base.js:223
+msgid "Couldn't load posts"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPage.jsx:450
+msgid "Couldn't load that character."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:304
+msgid "Couldn't load the next question."
+msgstr ""
+
+#: views/post.php:16
+msgid "Couldn't load this post"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:530
+msgid "Couldn't load this refsheet."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:624
+msgid "Couldn't make a new refsheet."
+msgstr ""
+
+#: frontend/src/js/popups/folder-creator.js:36
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:643
+msgid "Couldn't make the folder."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:639
+msgid "Couldn't move the refsheet."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:269
+msgid "Couldn't pin those."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:479
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:483
+msgid "Couldn't post this to your gallery."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Folder/FolderReorder.jsx:111
+msgid "Couldn't remove those posts."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:102
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:390
+#: php/Data/CharacterQuestionaire.php:119
+msgid "Couldn't save that answer."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:91
+msgid "Couldn't save the character."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPage.jsx:276
+msgid "Couldn't save the layout."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Folder/FolderReorder.jsx:118
+msgid "Couldn't save the order."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:431
+msgid "Couldn't save the refsheet."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:423
+msgid "Couldn't skip that question."
+msgstr ""
+
+#: frontend/src/js/views/settings/notifications.js:64
+msgid "Couldn't update push notifications for this browser"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:115
+msgid "Couldn't upload that icon."
+msgstr ""
+
+#: frontend/src/js/popups/charactor-creator.js:21
+#: frontend/src/js/popups/charactor-creator.js:70
+#: frontend/src/js/popups/folder-creator.js:66
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:146
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:709
+#: templates/page/lumen.php:193
+msgid "Create"
+msgstr ""
+
+#: frontend/src/js/views/user.js:214
+msgid "Create a new character!"
+msgstr ""
+
+#: frontend/src/js/popups/charactor-creator.js:14
+msgid "Create A New Character!"
+msgstr ""
+
+#: templates/page/lumen.php:66
+msgid "Create an Anthera account!"
+msgstr ""
+
+#: frontend/src/js/views/settings.js:61
+msgid "Create and manage templates"
 msgstr ""
 
 #: views/post_upload.php:123
 msgid "Create Draft"
 msgstr ""
 
-#: templates/page/lumen.php:387
+#: frontend/src/js/react/components/islands/Forum/ForumCreateThread.jsx:45
+msgid "Create new"
+msgstr ""
+
+#: views/settings.php:286
+msgid "Create New"
+msgstr ""
+
+#: views/settings.php:98
+msgid "Create Template"
+msgstr ""
+
+#: templates/page/lumen.php:386
 msgid "Create Text Post"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumCategory.jsx:78
+#: frontend/src/js/react/components/islands/Forum/ForumCreateThread.jsx:51
+#: frontend/src/js/react/components/islands/Forum/ForumCreateThread.jsx:69
+msgid "Create Thread"
+msgstr ""
+
+#: views/forum_create_post.php:9
+msgid "Create Thread - {name}"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumCreateThread.jsx:75
+msgid "Create thread in {categoryName}"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:385
+msgid "Create with picker"
+msgstr ""
+
+#: views/settings.php:57
+msgid "Create your anthera.me page!"
+msgstr ""
+
+#: frontend/src/js/elements/image-gallery-v3/themes/ig3-draftsItem.js:86
+msgid "Created"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPage.jsx:170
+msgid "Created {createdText}"
 msgstr ""
 
 #: views/post/sidebar.php:14
 msgid "Created <0/>"
 msgstr ""
 
+#: frontend/src/js/utils/gallerySettingElements.js:15
+msgid "Creator"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:211
+#: frontend/src/js/elements/feedback-button.js:331
+msgid "Critical"
+msgstr ""
+
+#: frontend/src/js/elements/image-drag-area.js:48
+msgid "Crop Image"
+msgstr ""
+
+#: frontend/src/js/views/post.js:176 frontend/src/js/views/post.js:185
+msgid "Currently displaying original version."
+msgstr ""
+
+#: frontend/src/js/views/post.js:175 frontend/src/js/views/post.js:184
+#: views/post/types/image.php:26
+msgid "Currently displaying small/compressed version."
+msgstr ""
+
+#: frontend/src/js/utils/folderSorting.js:7
+msgid "Custom order"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:408
+#: frontend/src/js/views/settings.js:116
+msgid "Date"
+msgstr ""
+
+#: frontend/src/js/utils/folderSorting.js:8
+msgid "Date added"
+msgstr ""
+
+#: frontend/src/js/utils/folderSorting.js:9
+msgid "Date created"
+msgstr ""
+
+#: frontend/src/js/utils/gallerySettingElements.js:11
+msgid "Date Created"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:323
+msgid "Date is in the future, and we are in the present."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:313
+msgid "Date is invalid."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:318
+msgid "Date is too old."
+msgstr ""
+
+#: frontend/src/js/utils/folderSorting.js:10
+msgid "Date published"
+msgstr ""
+
+#: frontend/src/js/utils/gallerySettingElements.js:10
+msgid "Date Published"
+msgstr ""
+
+#: frontend/src/js/views/settings.js:42
+msgid "Decide what you see and dont see"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:56
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:515
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:594
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:266
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1137
+#: frontend/src/js/react/components/islands/Forum/ForumPost.jsx:50
+#: frontend/src/js/react/components/islands/Forum/ForumPost.jsx:68
+msgid "Delete"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:141
+msgid "Delete answer"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:132
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:202
+msgid "Delete character"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/PostEditor.jsx:168
+msgid "Delete post"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:592
+msgid "Delete refsheet"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:55
+msgid "Delete this answer?"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:514
+msgid "Delete this refsheet?"
+msgstr ""
+
 #: variables.php:27
 msgid "Deleted (Moderated)"
 msgstr ""
 
-#: views/me_edit.php:190
-#: views/post/types/image.php:89
+#: views/post/invitebar.php:11
+msgid "Deny"
+msgstr ""
+
+#: frontend/src/js/views/post.js:500
+msgid "Denying"
+msgstr ""
+
+#: frontend/src/js/utils/gallerySettingElements.js:36
+msgid "Descending"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:484
+msgid "Describe this for people who can't see or watch it."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/Inputs/ImageEditor.jsx:91
+msgid ""
+"Describe this image for people who can't see it, like screen reader users."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:185
+#: frontend/src/js/react/components/islands/Editor/PostEditor.jsx:145
+#: frontend/src/js/react/components/islands/Editor/TemplateEditor.jsx:78
+#: views/me_edit.php:190 views/post/types/image.php:89
 msgid "Description"
 msgstr ""
 
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:161
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:554
+#: frontend/src/js/react/components/islands/Editor/PostEditor.jsx:116
+#: frontend/src/js/react/components/islands/Editor/TemplateEditor.jsx:61
+msgid "Details"
+msgstr ""
+
+#: frontend/src/js/utils/rating.js:26
+msgid ""
+"Direct sexual content is the main focus, showing genitalia or sexual acts "
+"explicitly."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/PostEditor.jsx:163
+msgid "Display"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:193
+#: frontend/src/js/elements/feedback-button.js:354
+msgid ""
+"Do you want to share a screenshot? This will help us debug and fix the bug "
+"faster."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:189
+#: frontend/src/js/views/settings/profile.js:58
+msgid "Done"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:386
+msgid "Done picking"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/PostEditor.jsx:9
+#: frontend/src/js/react/components/islands/Editor/PostEditor.jsx:91
+#: frontend/src/js/react/components/islands/Folder/FolderReorder.jsx:14
 #: variables.php:28
 msgid "Draft"
 msgstr ""
 
+#: frontend/src/js/elements/image-drag-area.js:311
+msgid "Drag {types} file here"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Folder/FolderReorder.jsx:164
+msgid ""
+"Drag the handle or use the arrows. Saving makes this folder use your custom "
+"order."
+msgstr ""
+
+#: frontend/src/js/react/components/elements/PanelLayout/PanelLayout.jsx:265
+msgid "Drag to move"
+msgstr ""
+
+#: frontend/src/js/elements/image-drag-area.js:296
+msgid "Drop to upload?"
+msgstr ""
+
+#: frontend/src/js/elements/image-gallery-v3/themes/ig3-draftsItem.js:102
+#: frontend/src/js/react/components/islands/Character/CharacterPage.jsx:130
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:273
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1055
+#: frontend/src/js/react/components/islands/Forum/ForumPost.jsx:67
+msgid "Edit"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:955
+msgid "Edit {authorName}"
+msgstr ""
+
+#: frontend/src/js/views/settings.js:28
+msgid "Edit account settings"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:140
+msgid "Edit answer"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPage.jsx:308
+msgid "Edit layout"
+msgstr ""
+
+#: views/settings.php:303
+msgid "Edit Page"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/PostEditor.jsx:84
 #: views/post/toolbar.php:49
 msgid "Edit Post"
 msgstr ""
 
-#: views/user.php:247
+#: views/user.php:251
 msgid "Edit Profile"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:544
+msgid "Edit refsheet"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/TemplateEditor.jsx:52
+msgid "Edit template"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1056
+msgid "Edit this author's role, or remove them from the post"
+msgstr ""
+
+#: frontend/src/js/views/settings.js:23 views/user.php:388
+msgid "Edit your profile"
+msgstr ""
+
+#: views/settings.php:75
+msgid "Edit your settings!"
+msgstr ""
+
+#: views/settings.php:92
+msgid ""
+"Editing a template after posts have been made using them will not edit those "
+"posts; it will only apply to posts made afterwards!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/Inputs/ImageEditor.jsx:141
+msgid ""
+"Enabling this option will disable anti-aliasing when upscaling the image to "
+"the user's screen resolution. It's best to use an uncompressed PNG in the "
+"resolution of the original pixel art for this."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:902
+msgid "Enter the full link, like https://example.com"
+msgstr ""
+
+#: frontend/src/js/elements/tag-blacklist.js:46
+msgid "Entirely hide this tag from results"
+msgstr ""
+
+#: frontend/src/js/ui/notifications.js:22
+msgid "ERROR: Type {notificationType} is not defined!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:174
+msgid "Every question has an answer from {characterName}."
+msgstr ""
+
+#: php/Data/Character.php:259
+msgid "Every trait needs a name."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:104
+msgid "Everything else was saved, but: {message}"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterSidebar.jsx:58
+msgid "Expand"
 msgstr ""
 
 #: frontend/src/js/react/components/islands/Language/LanguagePicker.jsx:28
 msgid "Experimental"
 msgstr ""
 
-#: php/Data/Post.php:55
+#: frontend/src/js/utils/rating.js:16 php/Data/Post.php:55
 msgid "Explicit"
 msgstr ""
 
-#: templates/page/lumen.php:308
-#: views/home.php:110
-#: views/home.php:250
+#: templates/page/lumen.php:84 templates/page/lumen.php:307
+#: templates/page/lumen.php:524 views/home.php:110 views/home.php:250
 msgid "Explore"
+msgstr ""
+
+#: views/explore.php:2 views/explore.php:10
+msgid "Explore Anthera!"
 msgstr ""
 
 #: views/home.php:139
@@ -144,23 +1378,94 @@ msgstr ""
 msgid "Explore the site!"
 msgstr ""
 
+#: views/post/sidebar.php:68
+msgid "External Author"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumCreateThread.jsx:32
+msgid "Failed to create the thread."
+msgstr ""
+
+#: frontend/src/js/elements/image-drag-area.js:55
+msgid "Failed to crop image, might be invalid format?"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumThread.jsx:70
+msgid "Failed to post."
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:140
+msgid "Failed to take screenshot. You can proceed without one"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:322
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:327
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:467
+msgid "Featured in"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:24
+msgid "Feedback"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:394
+msgid "Feedback sent!"
+msgstr ""
+
+#: frontend/src/js/react/components/elements/PanelLayout/PanelLayout.jsx:212
+msgid "Fill the column's height"
+msgstr ""
+
+#: frontend/src/js/views/settings.js:41 views/settings.php:44
+msgid "Filtering"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:213
+msgid "Finish"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1160
+msgid "Fix this to save your changes:"
+msgstr ""
+
+#: frontend/src/js/popups/folder-creator.js:50
+msgid "Folder name"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/PostEditor.jsx:135
+#: views/user.php:443
+msgid "Folders"
+msgstr ""
+
+#: views/user.php:454
+msgid "Folders collect your posts. Make one to get started!"
+msgstr ""
+
+#: frontend/src/js/views/user.js:88 views/user.php:237
+msgid "Follow"
+msgstr ""
+
 #: views/home.php:168
 msgid "Follow us on Bluesky"
 msgstr ""
 
-#: views/user.php:590
+#: views/user.php:598
 msgid "Followers"
 msgstr ""
 
-#: views/user.php:584
+#: views/user.php:592
 msgid "Following"
 msgstr ""
 
-#: views/user.php:226
+#: views/user.php:230
 msgid "Follows You"
 msgstr ""
 
-#: templates/page/lumen.php:316
+#: frontend/src/js/react/components/islands/Forum/ForumCategory.jsx:130
+#: frontend/src/js/react/components/islands/Forum/ForumCreateThread.jsx:74
+#: frontend/src/js/react/components/islands/Forum/ForumParts.jsx:10
+#: templates/page/lumen.php:92 templates/page/lumen.php:315
+#: templates/page/lumen.php:530
 msgid "Forum"
 msgstr ""
 
@@ -168,42 +1473,262 @@ msgstr ""
 msgid "Frequently Asked Questions"
 msgstr ""
 
-#: views/user.php:217
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:390
+msgid "From the images:"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPage.jsx:128
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:587
+#: views/user.php:221
 msgid "Gallery"
 msgstr ""
 
-#: views/post.php:244
+#: views/settings.php:231 views/settings.php:244
+msgid "Gallery Layout"
+msgstr ""
+
+#: frontend/src/js/elements/gallery-query-input.js:46
+#: frontend/src/js/elements/gallery-query-input.js:304
+msgid "Gallery query"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:169
+msgid "Gender"
+msgstr ""
+
+#: templates/page/lumen.php:510
+msgid ""
+"Get comments, replies and follows on this browser, even when Anthera isn't "
+"open."
+msgstr ""
+
+#: frontend/src/js/elements/image-gallery-v3/ig3-base.js:348
+msgid "Get started by uploading your first post!"
+msgstr ""
+
+#: frontend/src/js/elements/image-gallery-v3/ig3-themeItem.js:154
+msgid "GIF"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:31
+msgid "Give feedback"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:308
+msgid "Give feedback about {readableType}"
+msgstr ""
+
+#: frontend/src/js/popups/folder-creator.js:26
+msgid "Give the folder a name."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/PostEditor.jsx:48
+#: frontend/src/js/react/components/islands/Editor/PostEditor.jsx:87
+msgid "Give this post a name to save it"
+msgstr ""
+
+#: views/post.php:247
 msgid "Go Back"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:309
+msgid ""
+"Got ideas for a feature that could go here, a way to improve the ui, or just "
+"want to say hi? We'd love to hear from you!"
 msgstr ""
 
 #: views/home.php:157
 msgid "Got questions? We have answers! Maybe!"
 msgstr ""
 
-#: views/home.php:209
-msgid "hi! i'm tanza! i've been working on anthera since 2023 in my spare time, all the design, and development, has all been done by me!"
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1079
+msgid "Guest Authors"
 msgstr ""
 
-#: templates/page/lumen.php:304
-#: views/user.php:215
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:165
+msgid "Handle"
+msgstr ""
+
+#: frontend/src/js/elements/handle-check.js:70
+msgid "Handle Too Long"
+msgstr ""
+
+#: frontend/src/js/elements/handle-check.js:69
+msgid "Handle Too Short"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:20
+msgid "Handles can only use letters, numbers, - and _."
+msgstr ""
+
+#: views/home.php:209
+msgid ""
+"hi! i'm tanza! i've been working on anthera since 2023 in my spare time, all "
+"the design, and development, has all been done by me!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/PostEditor.jsx:9
+#: frontend/src/js/react/components/islands/Folder/FolderReorder.jsx:14
+msgid "Hidden"
+msgstr ""
+
+#: frontend/src/js/elements/tag-blacklist.js:35
+#: frontend/src/js/elements/user-rating-picker.js:179
+msgid "Hide"
+msgstr ""
+
+#: frontend/src/js/react/components/elements/ItemImage/ItemImage.jsx:194
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:126
+msgid "Hide again"
+msgstr ""
+
+#: frontend/src/js/views/user.js:241
+msgid "Hide Images"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:210
+#: frontend/src/js/elements/feedback-button.js:330
+msgid "High"
+msgstr ""
+
+#: frontend/src/js/utils/folderSorting.js:35
+msgid "Highest first"
+msgstr ""
+
+#: frontend/src/js/utils/rating.js:24
+msgid "Hints at sexual or violent themes without showing explicit content."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPage.jsx:126
+#: templates/page/lumen.php:303 views/user.php:219 views/wiki/page.php:6
 msgid "Home"
 msgstr ""
 
+#: frontend/src/js/elements/feedback-button.js:325
+msgid "How important is this to you?"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:312
+msgid "How was your experience using {readableType}?"
+msgstr ""
+
 #: views/home.php:210
-msgid "i'm hoping with my many new features and cool ideas i've put into this site over the years, it'll become a nice little community, or maybe something bigger!"
+msgid ""
+"i'm hoping with my many new features and cool ideas i've put into this site "
+"over the years, it'll become a nice little community, or maybe something "
+"bigger!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:128
+msgid "Icon"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1003
+msgid "If you want to add them back, they'll have to accept the invite again!"
+msgstr ""
+
+#: frontend/src/js/elements/image-drag-area.js:309
+msgid "image"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/PostEditor.jsx:71
+msgid "Image"
+msgstr ""
+
+#: frontend/src/js/elements/image-drag-area.js:95
+msgid "image \"{fileName}\" is too large (max {maxSize}MB)"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/Inputs/ImageEditor.jsx:106
+msgid "Image should be 1280x720 - will be cropped"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:582
+msgid "Images"
+msgstr ""
+
+#: frontend/src/js/elements/image-drag-area.js:317
+msgid "Images:"
+msgstr ""
+
+#: frontend/src/js/views/settings/notifications.js:33
+msgid "In app"
 msgstr ""
 
 #: views/home.php:211
-msgid "in the end, i made this for fun, i made this for the sillies who want to use it! i just hope you enjoy the site and give it a fair chance - things are still wonky and work in progress, but it's definitely getting somewhere"
+msgid ""
+"in the end, i made this for fun, i made this for the sillies who want to use "
+"it! i just hope you enjoy the site and give it a fair chance - things are "
+"still wonky and work in progress, but it's definitely getting somewhere"
+msgstr ""
+
+#: views/settings.php:252
+msgid "Info Grid"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:240
+msgid "Information sent with bug reports"
+msgstr ""
+
+#: frontend/src/js/elements/limited-input.js:34
+msgid "Input cannot exceed {max} characters"
+msgstr ""
+
+#: frontend/src/js/elements/handle-check.js:73
+msgid "Invalid"
+msgstr ""
+
+#: frontend/src/js/views/settings.js:56
+msgid "Invite a friend to the Anthera Beta!"
+msgstr ""
+
+#: views/post/sidebar.php:120
+msgid "Invite for {name} not accepted yet!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:826
+msgid "Invite Message"
+msgstr ""
+
+#: views/post/sidebar.php:93
+msgid "Invite not accepted yet!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1045
+msgid "Invite Pending"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:799
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1082
+msgid "Invite User"
+msgstr ""
+
+#: frontend/src/js/views/settings.js:55 views/settings.php:37
+msgid "Invites"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/Inputs/ImageEditor.jsx:139
+msgid "Is Pixel Art"
 msgstr ""
 
 #: views/post.php:20
 msgid "It may have been removed."
 msgstr ""
 
-#: views/post_edit.php:19
-#: views/post.php:50
+#: views/post_edit.php:19 views/post.php:50
 msgid "It may have broken our terms or guidelines."
+msgstr ""
+
+#: views/post.php:44
+msgid "It might be temporarily hidden or it may be a draft."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:77
+msgid "Items"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:783
+msgid "Join {userName}'s post to have {characterName} added!"
 msgstr ""
 
 #: views/home.php:99
@@ -214,49 +1739,418 @@ msgstr ""
 msgid "Join our Discord"
 msgstr ""
 
-#: views/home.php:27
-#: views/home.php:39
+#: templates/page/lumen.php:469
+msgid "Join our Discord!"
+msgstr ""
+
+#: views/home.php:27 views/home.php:39
 msgid "join our fun little community of floofers! :3"
 msgstr ""
 
-#: views/user.php:396
+#: views/user.php:404
 msgid "joined <0/>"
 msgstr ""
 
-#: templates/page/lumen.php:426
-#: views/settings.php:41
-#: views/settings.php:226
+#: frontend/src/js/react/components/islands/Forum/ForumPost.jsx:88
+msgid "Joined <0><1/></0>"
+msgstr ""
+
+#: frontend/src/js/views/settings.js:46 templates/page/lumen.php:425
+#: views/settings.php:41 views/settings.php:222
 msgid "Language"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumPost.jsx:118
+msgid "Last edited <0/>"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumCategory.jsx:117
+#: frontend/src/js/react/components/islands/Forum/ForumHome.jsx:72
+msgid "Last post"
 msgstr ""
 
 #: views/home.php:184
 msgid "Latest posts from the community"
 msgstr ""
 
-#: templates/page/lumen.php:324
-#: templates/page/lumen.php:373
+#: frontend/src/js/react/components/islands/Character/CharacterPage.jsx:287
+msgid "Layout saved!"
+msgstr ""
+
+#: views/explore.php:33
+msgid "Learn how to use search queries!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:201
+msgid "let's-a go"
+msgstr ""
+
+#: views/settings.php:240
+msgid "Light Theme"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:405
+msgid "Like Main, Outfit or Old design. Empty means it just counts up."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:870
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:962
+msgid "Link"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:897
+msgid "Link is required."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:172
+msgid "Link: {link}"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:16
+msgid "List"
+msgstr ""
+
+#: frontend/src/js/ui/notifications.js:237
+msgid "load more?"
+msgstr ""
+
+#: frontend/src/js/elements/advanced-text-field-v2.js:38
+msgid "Loading editor..."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Folder/FolderReorder.jsx:150
+msgid "Loading posts..."
+msgstr ""
+
+#: frontend/src/js/views/post.js:167
+msgid "Loading.."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumThread.jsx:51
+#: templates/page/lumen.php:219 templates/page/lumen.php:259
+msgid "Log in"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumCategory.jsx:80
+msgid "Log in to create a thread"
+msgstr ""
+
+#: frontend/src/js/views/post.js:422
+msgid "Log in to star this post"
+msgstr ""
+
+#: templates/page/lumen.php:323 templates/page/lumen.php:372
 msgid "Log Out"
 msgstr ""
 
-#: templates/page/lumen.php:288
-#: templates/page/lumen.php:365
+#: frontend/src/js/elements/feedback-button.js:208
+#: frontend/src/js/elements/feedback-button.js:328
+msgid "Low"
+msgstr ""
+
+#: frontend/src/js/utils/folderSorting.js:35
+msgid "Lowest first"
+msgstr ""
+
+#: templates/page/lumen.php:459
+msgid "Made by <0>UNTONE</0> with 🐾 :3"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:63
+msgid "Main"
+msgstr ""
+
+#: templates/page/lumen.php:287 templates/page/lumen.php:364
 msgid "Manage Uploads and Drafts"
 msgstr ""
 
-#: php/Data/Post.php:54
+#: frontend/src/js/views/settings.js:66
+msgid "Manage your anthera.me page!"
+msgstr ""
+
+#: views/settings.php:88
+msgid "Manage your templates"
+msgstr ""
+
+#: frontend/src/js/utils/rating.js:16 php/Data/Post.php:54
 msgid "Mature"
+msgstr ""
+
+#: frontend/src/js/elements/image-drag-area.js:321
+msgid "Max sizes"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:209
+#: frontend/src/js/elements/feedback-button.js:329
+msgid "Medium"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPage.jsx:135
+#: frontend/src/js/react/components/islands/Forum/ForumPost.jsx:101
+#: views/post/toolbar.php:23 views/user.php:240
+msgid "More"
 msgstr ""
 
 #: views/home.php:172
 msgid "More links:"
 msgstr ""
 
-#: templates/page/lumen.php:391
+#: frontend/src/js/react/components/islands/Folder/FolderReorder.jsx:43
+msgid "Move to the end"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Folder/FolderReorder.jsx:39
+msgid "Move to the start"
+msgstr ""
+
+#: frontend/src/js/views/settings.js:27
+msgid "My Account"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:164
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:368
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:168
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:401
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:865
+#: frontend/src/js/utils/folderSorting.js:11
+#: frontend/src/js/utils/gallerySettingElements.js:13 views/settings.php:125
+msgid "Name"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:894
+msgid "Name is required."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/PostEditor.jsx:16
+msgid "Name required"
+msgstr ""
+
+#: php/Data/Forum/ForumPosts.php:68 php/Data/Forum/ForumPosts.php:90
+#: php/Data/Forum/ForumThread.php:50
+msgid "Need post content!"
+msgstr ""
+
+#: templates/page/lumen.php:390
 msgid "New Character"
+msgstr ""
+
+#: frontend/src/js/popups/folder-creator.js:49
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:697
+msgid "New folder"
+msgstr ""
+
+#: templates/page/lumen.php:394 views/user.php:447
+msgid "New Folder"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:139
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:187
+msgid "New refsheet"
+msgstr ""
+
+#: frontend/src/js/elements/tag-input.js:220
+msgid "new tag"
+msgstr ""
+
+#: views/user.php:263
+msgid "New User Page"
+msgstr ""
+
+#: frontend/src/js/utils/folderSorting.js:40
+msgid "Newest first"
+msgstr ""
+
+#: frontend/src/js/elements/pagination-el.js:143
+#: frontend/src/js/elements/pagination-el.js:145
+msgid "Next page"
+msgstr ""
+
+#: views/post/folderbars.php:22
+msgid "Next post"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:307
+msgid "No date is defined."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:97
+msgid "No description yet."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1087
+msgid "No guest authors yet."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:97
+msgid "No images yet"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterSidebar.jsx:124
+msgid "No matches."
+msgstr ""
+
+#: views/wiki.php:66 views/wiki/home.php:29
+msgid "No pages found."
+msgstr ""
+
+#: frontend/src/js/react/components/elements/PanelLayout/PanelLayout.jsx:429
+msgid "No panels yet, add one to get started."
+msgstr ""
+
+#: frontend/src/js/elements/item-picker.js:37
+msgid "No posts found"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:661
+msgid "No refsheets yet"
+msgstr ""
+
+#: frontend/src/js/elements/searchable-dropdown.js:76
+msgid "No results"
+msgstr ""
+
+#: templates/page/lumen.php:513
+msgid "No thanks"
+msgstr ""
+
+#: php/Data/Forum/ForumPosts.php:34
+msgid "No thread ID defined?"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumHome.jsx:12
+msgid "No threads yet"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:160
+msgid "No traits yet."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:209
+msgid "No traits yet. Things like likes, height or a favourite colour go here."
+msgstr ""
+
+#: frontend/src/js/elements/handle-check.js:72
+msgid "Not Alphanumeric"
+msgstr ""
+
+#: frontend/src/js/elements/handle-check.js:71
+msgid "Not Available"
+msgstr ""
+
+#: php/Data/Forum/ForumPosts.php:87 php/Data/Forum/ForumPosts.php:108
+msgid "not yours"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:547
+msgid "Note"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:369
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:569
+msgid "Notes"
+msgstr ""
+
+#: frontend/src/js/elements/item-picker.js:213
+msgid "Nothing selected"
+msgstr ""
+
+#: frontend/src/js/views/settings.js:50 templates/page/lumen.php:198
+#: templates/page/lumen.php:538 views/settings.php:45 views/settings.php:214
+msgid "Notifications"
+msgstr ""
+
+#: frontend/src/js/views/settings/notifications.js:84
+#: frontend/src/js/views/settings/notifications.js:89
+msgid ""
+"Notifications are blocked for Anthera, you can allow them in your browser's "
+"site settings."
+msgstr ""
+
+#: frontend/src/js/ui/push-prompt.js:37
+msgid ""
+"Notifications are blocked for this site, you can allow them in your "
+"browser's site settings."
+msgstr ""
+
+#: frontend/src/js/ui/push-prompt.js:40
+msgid "Notifications are on! You can pick which ones you get in Settings."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:994
+msgid "oh, ok :)"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:249
+msgid "OK"
+msgstr ""
+
+#: frontend/src/js/utils/folderSorting.js:40
+msgid "Oldest first"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:78
+msgid "One item per line, they show up as separate tags."
+msgstr ""
+
+#: php/Data/Character.php:246
+msgid "One of the traits couldn't be read."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:83
+msgid "One quote per line."
+msgstr ""
+
+#: php/Data/CharacterRefsheets.php:90
+msgid "Only image posts can be refsheets."
+msgstr ""
+
+#: frontend/src/js/elements/image-gallery-v3/ig3-base.js:338
+#: frontend/src/js/elements/image-gallery-v3/ig3-base.js:346
+msgid "Oops, there's nothing here!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:689
+msgid "Open folder"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:593
+msgid "or"
+msgstr ""
+
+#: frontend/src/js/elements/image-drag-area.js:312
+msgid "or click here to upload"
+msgstr ""
+
+#: frontend/src/js/popups/folder-creator.js:59
+msgid "Order"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Folder/FolderReorder.jsx:142
+msgid "Order saved!"
+msgstr ""
+
+#: views/post/types/image.php:30
+msgid "Original"
 msgstr ""
 
 #: views/home.php:174
 msgid "Our Roadmap"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:89
+msgid "Out of"
+msgstr ""
+
+#: php/Data/Wiki.php:108
+msgid "Page not found"
+msgstr ""
+
+#: frontend/src/js/react/components/elements/PanelLayout/PanelLayout.jsx:433
+msgid "Panel"
+msgstr ""
+
+#: frontend/src/js/elements/image-drag-area.js:133
+msgid "Pasted image"
 msgstr ""
 
 #: variables.php:31
@@ -267,8 +2161,91 @@ msgstr ""
 msgid "Photo"
 msgstr ""
 
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:176
+msgid "Pick a post for this refsheet"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:346
+msgid "Pick a rating"
+msgstr ""
+
+#: php/Data/CharacterRefsheets.php:103
+msgid "Pick an image for the refsheet first."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:365
+msgid "Pick from an image"
+msgstr ""
+
+#: frontend/src/js/elements/item-picker.js:56
+#: frontend/src/js/elements/item-picker.js:75
+msgid "Pick posts"
+msgstr ""
+
+#: php/Data/Character.php:517
+msgid "Pick some posts to pin."
+msgstr ""
+
+#: frontend/src/js/views/settings.js:47
+msgid "Pick the language Anthera is shown in"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:288
+msgid ""
+"Pick up to {MAX_PINNED} of your favourite pieces of {characterName} to show "
+"here."
+msgstr ""
+
+#: frontend/src/js/views/settings.js:51
+msgid "Pick what you get notified about"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:265
+msgid "Pin"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:285
+msgid "Pin art"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:263
+msgid "Pin art of {characterName}"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumCategory.jsx:29
+msgid "Pinned"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:283
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:295
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:466
+msgid "Pinned art"
+msgstr ""
+
+#: views/post/types/image.php:60
+msgid "Please check again later."
+msgstr ""
+
+#: views/wiki/home.php:52
+msgid "Please contribute on our GitHub!"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:176
+msgid "Please describe the bug in as much detail as possible"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumThread.jsx:50
+msgid "Please log in to reply to this thread"
+msgstr ""
+
+#: frontend/src/js/views/post.js:421
+msgid "Please log in to star a post"
+msgstr ""
+
 #: views/post_upload.php:118
-msgid "Please read the <0>Content Rules</0> and <1>Community Guidelines</1> before proceeding!"
+msgid ""
+"Please read the <0>Content Rules</0> and <1>Community Guidelines</1> before "
+"proceeding!"
 msgstr ""
 
 #: views/home.php:189
@@ -279,23 +2256,153 @@ msgstr ""
 msgid "Post"
 msgstr ""
 
+#: frontend/src/js/react/components/islands/Forum/ForumThread.jsx:88
+msgctxt "verb"
+msgid "Post"
+msgstr ""
+
+#: php/Data/Forum/ForumThread.php:80
+msgid "Post added"
+msgstr ""
+
+#: php/Data/Forum/ForumPosts.php:80
+msgid "Post created"
+msgstr ""
+
+#: php/Data/Forum/ForumPosts.php:125
+msgid "Post deleted"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:302
+msgid "Post has no name."
+msgstr ""
+
+#: frontend/src/js/elements/image-gallery-v3/ig3-themeItem.js:213
+#: frontend/src/js/react/components/elements/ItemImage/ItemImage.jsx:22
+#: frontend/src/js/views/post.js:58
+msgid "Post is {ratingName}"
+msgstr ""
+
+#: php/Data/Forum/ForumPosts.php:25
+msgid "Post not found"
+msgstr ""
+
+#: php/Data/Forum/ForumPosts.php:101
+msgid "Post updated"
+msgstr ""
+
 #: views/post/sidebar.php:8
 msgid "Posted <0/>"
 msgstr ""
 
-#: views/home.php:178
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:487
+msgid "Posted to your gallery!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:197
+#: frontend/src/js/react/components/islands/Forum/ForumHome.jsx:71
+msgid "Posts"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:514
+msgid "Posts that are in your gallery or were picked from it stay there."
+msgstr ""
+
+#: frontend/src/js/elements/pagination-el.js:144
+#: frontend/src/js/elements/pagination-el.js:146
+msgid "Previous page"
+msgstr ""
+
+#: views/post/folderbars.php:9
+msgid "Previous post"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:205
+msgid "Priority"
+msgstr ""
+
+#: templates/page/lumen.php:474 views/home.php:178
 msgid "Privacy Policy"
 msgstr ""
 
-#: variables.php:30
+#: frontend/src/js/utils/folderSorting.js:21
+msgid "Private, only you"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/Inputs/ImageEditor.jsx:64
+msgid "Processing upload, this may take a moment..."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/Inputs/VideoEditor.jsx:62
+msgid "Processing video..."
+msgstr ""
+
+#: frontend/src/js/views/settings.js:22 views/settings.php:33
+#: views/settings.php:73
+msgid "Profile"
+msgstr ""
+
+#: php/Data/Character.php:569 php/Data/Character.php:573
+msgid "Profile pictures have to be a PNG or JPG."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:168
+#: views/settings.php:130
+msgid "Pronouns"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/PostEditor.jsx:9
+#: frontend/src/js/utils/folderSorting.js:19 variables.php:30
 msgid "Public"
 msgstr ""
 
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:323
+msgid "Public folders with art of {characterName} show up here."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1118
 #: views/me_edit.php:39
 msgid "Publish"
 msgstr ""
 
-#: views/settings.php:194
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:252
+msgid "Publishing post..."
+msgstr ""
+
+#: frontend/src/js/views/settings/notifications.js:34
+msgid "Push"
+msgstr ""
+
+#: frontend/src/js/views/settings/notifications.js:78
+msgid "Push notifications are off on this browser."
+msgstr ""
+
+#: frontend/src/js/views/settings/notifications.js:94
+msgid ""
+"Push notifications are on for this browser, they're set separately on each "
+"one."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:435
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:452
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:469
+msgid "Questionaire"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:482
+msgid "Quit"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:19
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:82
+msgid "Quotes"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:174
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:559
+#: frontend/src/js/react/components/islands/Editor/PostEditor.jsx:124
+#: frontend/src/js/react/components/islands/Editor/TemplateEditor.jsx:68
+#: views/settings.php:190
 msgid "Rating"
 msgstr ""
 
@@ -303,172 +2410,1158 @@ msgstr ""
 msgid "Read the Wiki!"
 msgstr ""
 
-#: views/user.php:331
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:195
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:465
+msgid "Recent art"
+msgstr ""
+
+#: views/user.php:339
 msgid "Recent Uploads"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPage.jsx:325
+msgid "Redo"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:66
+msgid "Refsheet {number}"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPage.jsx:127
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:376
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:389
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:463
+msgid "Refsheets"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:465
+msgid ""
+"Refsheets only show up on this character. You can also post one to your "
+"gallery like any other post."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:662
+msgid "Refsheets show how {characterName} looks, with colours people can copy."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:377
+msgid "Refsheets you add in the Refsheets tab show up here."
+msgstr ""
+
+#: frontend/src/js/elements/image-drag-area.js:276
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1005
+msgid "Remove"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:581
+msgid "Remove character"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:370
+msgid "Remove colour"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:133
+msgid "Remove icon"
+msgstr ""
+
+#: frontend/src/js/react/components/elements/PanelLayout/PanelLayout.jsx:270
+msgid "Remove panel"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:172
+msgid "Remove trait"
+msgstr ""
+
+#: frontend/src/js/views/settings/connections.js:44
+msgid "Removed {connectionApp}"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumThread.jsx:75
+msgid "Replied to post"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumPost.jsx:98
+#: frontend/src/js/react/components/islands/Forum/ForumThread.jsx:85
+msgid "Reply"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPage.jsx:136
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:274
+#: frontend/src/js/react/components/islands/Forum/ForumPost.jsx:71
+#: views/post/toolbar.php:27 views/user.php:244
+msgid "Report"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:30
+msgid "Report a bug"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:420
+msgid "Report a bug or give feedback about {readableType}"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:174
+msgid "Report a bug with {readableType}"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPage.jsx:326
+msgid "Reset to default"
+msgstr ""
+
+#: frontend/src/js/utils/folderSorting.js:38
+msgid "Reversed"
 msgstr ""
 
 #: views/home.php:253
 msgid "Roadmap"
 msgstr ""
 
-#: php/Data/Post.php:52
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:822
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:875
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:957
+msgid "Role"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:895
+msgid "Role is required."
+msgstr ""
+
+#: frontend/src/js/utils/gallerySettingElements.js:16
+msgid "Roll a dice! :3"
+msgstr ""
+
+#: frontend/src/js/utils/rating.js:16 php/Data/Post.php:52
 msgid "Safe"
 msgstr ""
 
-#: templates/page/lumen.php:292
-#: templates/page/lumen.php:369
-#: views/me_edit.php:126
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:132
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:441
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:969
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1105
+#: frontend/src/js/react/components/islands/Forum/ForumPost.jsx:111
+msgid "Save"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:198
+msgid "Save changes"
+msgstr ""
+
+#: views/settings.php:79
+msgid "Save Changes"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPage.jsx:328
+msgid "Save layout"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Folder/FolderReorder.jsx:168
+msgid "Save order"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:230
+msgid "Saved your changes, but some characters could not be updated."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:235
+msgid "Saved your changes, but the folders could not be updated."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:240
+msgid "Saved your changes!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:17
+msgid "Scale"
+msgstr ""
+
+#: frontend/src/js/elements/font-picker.js:118 views/explore.php:29
+msgid "Search"
+msgstr ""
+
+#: frontend/src/js/elements/gallery-query-input.js:56
+#: frontend/src/js/elements/gallery-query-input.js:57
+msgid "Search Anthera!"
+msgstr ""
+
+#: frontend/src/js/elements/quicksearch-bar.js:33
+msgid "Search for a character"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterSidebar.jsx:81
+msgid "Search for a character!"
+msgstr ""
+
+#: frontend/src/js/elements/tag-input.js:36
+msgid "Search for a tag"
+msgstr ""
+
+#: frontend/src/js/elements/quicksearch-bar.js:31
+msgid "Search for a user"
+msgstr ""
+
+#: views/wiki/home.php:7
+msgid "Search the wiki"
+msgstr ""
+
+#: views/wiki.php:59
+msgid "Search wiki pages"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:662
+msgid "Search your folders"
+msgstr ""
+
+#: frontend/src/js/elements/item-picker.js:115
+msgid "Search your posts, tags work too (#wolf)"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:171
+msgid "Section"
+msgstr ""
+
+#: frontend/src/js/elements/item-picker.js:124
+msgid "Select all loaded"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:189
+msgid "Select existing post"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:831
+msgid "Send Invite"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:194
+#: frontend/src/js/elements/feedback-button.js:355
+msgid "Send screenshot?"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:268
+msgid "Sending bug report"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:378
+msgid "Sending feedback"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:234
+msgid ""
+"Sending this report will include information about your browser, OS, and "
+"device."
+msgstr ""
+
+#: templates/page/lumen.php:291 templates/page/lumen.php:368
+#: views/me_edit.php:126 views/settings.php:2 views/settings.php:30
 msgid "Settings"
 msgstr ""
 
+#: frontend/src/js/utils/rating.js:25
+msgid ""
+"Sexual or violent elements may appear but are passive or background; nothing "
+"explicit happens."
+msgstr ""
+
+#: views/post/toolbar.php:33
+msgid "Share this post"
+msgstr ""
+
 #: views/home.php:131
-msgid "Share your artwork, photos, videos, and GIFs, create detailed profiles for your fursonas and characters, collaborate with friends as guest authors on your posts, and chat with the community on the forum!"
+msgid ""
+"Share your artwork, photos, videos, and GIFs, create detailed profiles for "
+"your fursonas and characters, collaborate with friends as guest authors on "
+"your posts, and chat with the community on the forum!"
+msgstr ""
+
+#: frontend/src/js/elements/image-gallery-v3/ig3-themeItem.js:150
+#: frontend/src/js/elements/user-rating-picker.js:181
+#: frontend/src/js/react/components/elements/ItemImage/ItemImage.jsx:205
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:154
+msgid "Show"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPage.jsx:197
+msgid "Show anyway"
+msgstr ""
+
+#: frontend/src/js/views/user.js:239 views/user.php:318
+msgid "Show Images"
+msgstr ""
+
+#: views/post/types/image.php:20 views/post/types/image.php:52
+msgid "Show Post"
+msgstr ""
+
+#: views/explore.php:38
+msgid "Show posts by @warpthedragon"
+msgstr ""
+
+#: views/explore.php:44
+msgid "Show posts with tanza in them"
+msgstr ""
+
+#: views/explore.php:41
+msgid "Show suggestive posts"
 msgstr ""
 
 #: views/home.php:240
 msgid "Sign Up / Log In"
 msgstr ""
 
+#: frontend/src/js/react/components/islands/Forum/ForumPost.jsx:47
+msgid ""
+"Since this is the primary post of the thread, the thread will also be "
+"deleted. This cannot be undone!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:507
+msgid "Skip card"
+msgstr ""
+
+#: views/post/types/image.php:29
+msgid "Small"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:683
+msgid "Smart folders fill themselves from a search"
+msgstr ""
+
 #: views/home.php:198
 msgid "smol thing:"
 msgstr ""
 
-#: views/post/sidebar.php:30
-#: views/user.php:219
-msgid "Stars"
+#: views/explore.php:35
+msgid "Some examples:"
 msgstr ""
 
-#: php/Data/Post.php:53
+#: views/post.php:16
+msgid ""
+"Something went wrong while loading this post, please try again in a moment."
+msgstr ""
+
+#: frontend/src/js/elements/image-gallery-v3/ig3-base.js:224
+msgid "Something went wrong while loading, please try again."
+msgstr ""
+
+#: frontend/src/js/utils/connections.js:22
+msgid "something's broken, sorry!"
+msgstr ""
+
+#: frontend/src/js/popups/folder-creator.js:54
+msgid "Sort by"
+msgstr ""
+
+#: views/explore.php:18
+msgid "Sort By"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:170
+msgid "Species"
+msgstr ""
+
+#: frontend/src/js/elements/video-player.js:76
+#: frontend/src/js/elements/video-player.js:81
+msgid "Speed"
+msgstr ""
+
+#: views/post/toolbar.php:34
+msgid "Star this post"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumThread.jsx:141
+msgid "Started by <0>{creatorName}</0>"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:258
+#: frontend/src/js/elements/feedback-button.js:367
+msgid "Submit"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:320
+msgid "Suggestion / Feedback"
+msgstr ""
+
+#: frontend/src/js/utils/rating.js:16 php/Data/Post.php:53
 msgid "Suggestive"
+msgstr ""
+
+#: views/settings.php:206
+msgid "Tag Block List"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:415
+msgid "Tags"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:38
+msgid "Taking screenshot"
 msgstr ""
 
 #: views/home.php:205
 msgid "Tanza's Profile Picture"
 msgstr ""
 
-#: views/home.php:177
+#: frontend/src/js/views/settings.js:60 views/settings.php:35
+msgid "Templates"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:530
+msgid "Templates can only include your own characters."
+msgstr ""
+
+#: templates/page/lumen.php:473 views/home.php:177
 msgid "Terms of Service"
 msgstr ""
 
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:468
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:15
 #: variables.php:21
 msgid "Text"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:285
+#: frontend/src/js/elements/feedback-button.js:395
+msgid "Thank you for your feedback!"
 msgstr ""
 
 #: views/home.php:213
 msgid "thanks!"
 msgstr ""
 
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:522
+msgid "That character is already added!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:18
+msgid "That handle is too long (32 characters maximum)."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:17
+msgid "That handle is too short (3 characters minimum)."
+msgstr ""
+
+#: php/Data/Character.php:186
+msgid "That isn't a rating."
+msgstr ""
+
+#: php/Data/Character.php:181
+msgid "That name is too long (64 characters maximum)."
+msgstr ""
+
+#: php/Data/CharacterRefsheets.php:93
+msgid "That post is already a refsheet."
+msgstr ""
+
+#: php/Data/CharacterQuestionaire.php:102
+#: php/Data/CharacterQuestionaire.php:126
+msgid "That question doesn't exist anymore."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:186
+msgid "That's every question!"
+msgstr ""
+
+#: views/settings.php:202
+msgid "The \"blur\" option is not yet supported across the entire site."
+msgstr ""
+
+#: php/Data/Character.php:351
+msgid "The banner is too big (20MB maximum)."
+msgstr ""
+
 #: views/home.php:93
 msgid "the fluffiest art site around!"
 msgstr ""
 
+#: frontend/src/js/elements/feedback-button.js:242
+msgid "The following information is sent:"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:905
+msgid "The link has to start with http:// or https://"
+msgstr ""
+
+#: php/Data/Character.php:566
+msgid "The profile picture is too big (20MB maximum)."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Questionaire.jsx:55
+msgid "The question can come up again later."
+msgstr ""
+
+#: php/Data/Wiki.php:92 php/Data/Wiki.php:107
+msgid "The wiki for Anthera"
+msgstr ""
+
+#: views/settings.php:230 views/settings.php:234
+msgid "Theme"
+msgstr ""
+
+#: frontend/src/js/views/settings.js:36 views/settings.php:40
+msgid "Theme & Layout"
+msgstr ""
+
+#: frontend/src/js/react/components/elements/PanelLayout/PanelLayout.jsx:485
+msgid "There's not enough room for that panel there."
+msgstr ""
+
+#: frontend/src/js/elements/item-picker.js:38
+msgid "There's nothing left to add."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Folder/FolderReorder.jsx:172
+msgid "There's nothing to arrange."
+msgstr ""
+
+#: templates/page/lumen.php:477
+msgid "Third-party Licences"
+msgstr ""
+
+#: frontend/src/js/views/settings/notifications.js:82
+msgid "This browser doesn't support push notifications."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:265
+#: frontend/src/js/react/components/islands/Forum/ForumPost.jsx:45
+msgid "This cannot be undone!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumCategory.jsx:109
+msgid "This category doesn't have any threads yet?"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumCategory.jsx:88
+#: frontend/src/js/react/components/islands/Forum/ForumCreateThread.jsx:56
+msgid "This category is locked"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPage.jsx:196
+msgid "This character is marked as containing {ratingLower} content."
+msgstr ""
+
 #: views/post/sidebar.php:18
-msgid "This date is provided by the poster and may not represent the true creation date."
+msgid ""
+"This date is provided by the poster and may not represent the true creation "
+"date."
+msgstr ""
+
+#: views/forum_category.php:5 views/forum_create_post.php:5
+msgid "This forum category doesn't exist, or it has been removed."
+msgstr ""
+
+#: views/post/types/image.php:18 views/post/types/image.php:50
+msgid "This image is blurred"
+msgstr ""
+
+#: frontend/src/js/elements/image-gallery-v3/ig3-themeItem.js:264
+msgid "This image is cropped, click to view full size"
+msgstr ""
+
+#: views/user.php:517
+msgid ""
+"This includes all the user's uploads, and any posts that they're a guest "
+"author on"
+msgstr ""
+
+#: frontend/src/js/views/settings.js:114
+msgid "This info is not shared with other users."
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:241
+msgid ""
+"This information is sent to help us debug and fix bugs. It does not include "
+"any personal information."
+msgstr ""
+
+#: frontend/src/js/elements/handle-check.js:61
+msgid "This is already your handle, silly!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1038
+msgid "This is an external author and will link to an external URL!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/Inputs/VideoEditor.jsx:64
+msgid "This may take a few minutes!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:441
+msgid "This panel is not visible until you answer your first question."
+msgstr ""
+
+#: frontend/src/js/views/post.js:321
+msgid "this post"
 msgstr ""
 
 #: views/post.php:20
 msgid "This post does not exist!"
 msgstr ""
 
-#: views/post_edit.php:19
-#: views/post.php:50
+#: views/post_edit.php:19 views/post.php:50
 msgid "This post has been removed"
 msgstr ""
 
-#: views/post.php:239
+#: frontend/src/js/elements/image-gallery-v3/ig3-themeItem.js:148
+msgid "This post is hidden"
+msgstr ""
+
+#: views/post.php:242
 msgid "This post is hidden by your blocklist."
+msgstr ""
+
+#: views/post.php:44
+msgid "This post is not public"
 msgstr ""
 
 #: views/post.php:26
 msgid "This post is rated {rating}."
 msgstr ""
 
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:256
+msgid "This post is waiting for moderation, only you can see it here for now."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:254
+msgid "This post was removed by moderation, only you can see it here."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:275
+msgid "this refsheet"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:460
+msgid "This refsheet is also posted to your gallery."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:204
+msgid ""
+"This removes the character, its refsheets and its pinned art. Posts in your "
+"gallery stay."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/PostEditor.jsx:170
+msgid "This removes the post and everything attached to it."
+msgstr ""
+
+#: views/forum_thread.php:6
+msgid "This thread doesn't exist, or it has been removed."
+msgstr ""
+
+#: views/user.php:186
+msgid ""
+"This user has marked their profile as {rating}, and as you do not have that "
+"rating enabled we cannot show you this content."
+msgstr ""
+
+#: views/user.php:311
+msgid "This user has marked their profile as containing {rating} content."
+msgstr ""
+
+#: views/user.php:11
+msgid "This user is currently restricted."
+msgstr ""
+
+#: views/post/types/image.php:59
+msgid "This video hasn't been processed yet"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:267
+msgid "This will take a moment..."
+msgstr ""
+
+#: php/Data/Forum/ForumThread.php:64
+msgid "Thread created"
+msgstr ""
+
+#: php/Data/Forum/ForumThread.php:93
+msgid "Thread deleted"
+msgstr ""
+
+#: php/Data/Forum/ForumThread.php:27 views/forum_thread.php:6
+msgid "Thread not found"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumPost.jsx:95
+msgid "Thread starter"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumCategory.jsx:136
+#: frontend/src/js/react/components/islands/Forum/ForumHome.jsx:70
+msgid "Threads"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/PostEditor.jsx:157
+msgid "Thumbnail"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:224
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:404
+#: frontend/src/js/react/components/islands/Forum/ForumCreateThread.jsx:47
+msgid "Title"
+msgstr ""
+
+#: php/Data/Character.php:261
+msgid "Trait names can be 64 characters at most."
+msgstr ""
+
+#: php/Data/Character.php:292
+msgid "Trait sections can be 64 characters at most."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:191
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:147
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:464
+msgid "Traits"
+msgstr ""
+
+#: frontend/src/js/elements/item-picker.js:38
+msgid "Try a different search."
+msgstr ""
+
+#: frontend/src/js/elements/image-gallery-v3/ig3-base.js:225
+msgid "Try again"
+msgstr ""
+
+#: frontend/src/js/elements/image-gallery-v3/ig3-base.js:353
+msgid "Try different search terms, or remove some filters."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/Inputs/VideoEditor.jsx:53
+msgid "Try uploading it again, or a different format."
+msgstr ""
+
+#: frontend/src/js/views/settings/notifications.js:95
+msgid "Turn off for this browser"
+msgstr ""
+
+#: templates/page/lumen.php:514
+msgid "Turn on"
+msgstr ""
+
+#: frontend/src/js/views/settings/notifications.js:86
+msgid "Turn on for this browser"
+msgstr ""
+
+#: templates/page/lumen.php:509
+msgid "Turn on notifications?"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:169
+msgid "Type"
+msgstr ""
+
+#: views/user.php:176
+msgid "Unblur"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPage.jsx:324
+msgid "Undo"
+msgstr ""
+
+#: frontend/src/js/views/user.js:85 views/user.php:235
+msgid "Unfollow"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/PostEditor.jsx:9
+#: frontend/src/js/react/components/islands/Folder/FolderReorder.jsx:14
 #: variables.php:29
 msgid "Unlisted"
 msgstr ""
 
-#: templates/page/lumen.php:383
+#: frontend/src/js/utils/folderSorting.js:20
+msgid "Unlisted, only people with the link"
+msgstr ""
+
+#: frontend/src/js/elements/image-gallery-v3/themes/ig3-draftsItem.js:65
+msgid "Untitled"
+msgstr ""
+
+#: views/settings.php:277
+msgid "UNTONE Account Settings"
+msgstr ""
+
+#: frontend/src/js/views/settings.js:120 frontend/src/js/views/settings.js:171
+msgid "Update"
+msgstr ""
+
+#: frontend/src/js/views/settings.js:145
+msgid "Updated birth date!"
+msgstr ""
+
+#: frontend/src/js/views/settings.js:196
+msgid "Updated handle"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/Inputs/ImageEditor.jsx:219
+msgid "Upload"
+msgstr ""
+
+#: templates/page/lumen.php:382
 msgid "Upload Image or Video"
+msgstr ""
+
+#: views/settings.php:117
+msgid "Upload new banner"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/Inputs/ImageEditor.jsx:212
+msgid "Upload New Image"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:188
+msgid "Upload new refsheet"
+msgstr ""
+
+#: views/settings.php:155
+msgid "Upload new wallpaper"
 msgstr ""
 
 #: views/post/toolbar.php:11
 msgid "uploaded by <0>{names}</0>"
 msgstr ""
 
-#: views/user.php:216
+#: frontend/src/js/views/settings/profile.js:53
+msgid "Uploading new data"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:168
+#: frontend/src/js/react/components/islands/Editor/Inputs/ImageEditor.jsx:228
+msgid "Uploading..."
+msgstr ""
+
+#: views/user.php:220
 msgid "Uploads"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:179
+msgid "Use as refsheet"
+msgstr ""
+
+#: frontend/src/js/views/settings/invites.js:33
+msgid "Used by {userMark}"
+msgstr ""
+
+#: views/settings.php:136
+msgid "User Bio"
+msgstr ""
+
+#: views/settings.php:121
+msgid "User Details"
 msgstr ""
 
 #: views/user.php:6
 msgid "User does not exist"
 msgstr ""
 
+#: views/user.php:54
+msgid "User Profile"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:88
+#: frontend/src/js/react/components/islands/Character/TraitsEditor.jsx:97
+msgid "Value"
+msgstr ""
+
+#: frontend/src/js/elements/image-drag-area.js:309
+msgid "video"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/PostEditor.jsx:74
 #: variables.php:16
 msgid "Video"
 msgstr ""
 
-#: views/post.php:243
+#: frontend/src/js/elements/image-drag-area.js:97
+msgid "video \"{fileName}\" is too large (max {maxSize}MB)"
+msgstr ""
+
+#: frontend/src/js/elements/image-drag-area.js:318
+msgid "Videos:"
+msgstr ""
+
+#: frontend/src/js/elements/image-gallery-v3/themes/ig3-draftsItem.js:103
+msgid "View"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterSidebar.jsx:70
+msgid "View {userName}'s profile"
+msgstr ""
+
+#: views/user.php:424
+msgid "View All"
+msgstr ""
+
+#: views/post.php:246
 msgid "View Anyway"
 msgstr ""
 
-#: views/user.php:333
+#: views/user.php:341
 msgid "View More"
 msgstr ""
 
-#: views/post/sidebar.php:140
+#: views/post/sidebar.php:138
 msgid "View more from {name}"
 msgstr ""
 
-#: views/home.php:105
-#: views/home.php:245
+#: frontend/src/js/react/components/islands/Character/Refsheets.jsx:271
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1132
+msgid "View post"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPanels.jsx:417
+msgid "View refsheet"
+msgstr ""
+
+#: views/home.php:105 views/home.php:245
 msgid "View Your Profile!"
 msgstr ""
 
-#: views/post/sidebar.php:34
+#: frontend/src/js/elements/image-gallery-v3/themes/ig3-draftsItem.js:96
+#: frontend/src/js/utils/folderSorting.js:12
+#: frontend/src/js/utils/gallerySettingElements.js:12 views/post/sidebar.php:34
 msgid "Views"
+msgstr ""
+
+#: templates/page/lumen.php:63
+msgid "Visit <0>{name}</0>'s profile!"
+msgstr ""
+
+#: templates/page/lumen.php:466
+msgid "Visit our Bluesky"
 msgstr ""
 
 #: views/home.php:144
 msgid "Visit the Forum!"
 msgstr ""
 
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1069
+msgid "Wait..."
+msgstr ""
+
+#: views/settings.php:150
+msgid "Wallpaper"
+msgstr ""
+
+#: views/wiki/home.php:51
+msgid "Want to help write the wiki?"
+msgstr ""
+
 #: views/home.php:208
 msgid "wasn't sure where to put this, so here it is >:3"
 msgstr ""
 
+#: frontend/src/js/elements/feedback-button.js:248
+msgid "We also record which user reported the bug."
+msgstr ""
+
+#: frontend/src/js/elements/image-gallery-v3/ig3-base.js:351
+msgid "We couldn't find any posts!"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:262
+msgid ""
+"We might try get in contact through Discord, e-mail, or other methods if we "
+"need more information or have updates for this issue!"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:371
+msgid ""
+"We might try get in contact through Discord, e-mail, or other methods if we "
+"need more information or have updates for this!"
+msgstr ""
+
 #: views/home.php:133
-msgid "We're constantly focused on developing new features and unique functionalities for Anthera, I hope you'll consider joining! :3"
+msgid ""
+"We're constantly focused on developing new features and unique "
+"functionalities for Anthera, I hope you'll consider joining! :3"
 msgstr ""
 
 #: views/home.php:129
 msgid "Welcome to Anthera!"
 msgstr ""
 
-#: templates/page/lumen.php:312
-#: views/home.php:254
+#: views/wiki/home.php:4
+msgid ""
+"Welcome to the Anthera Wiki, your go-to source for anything to do with "
+"Anthera!"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:187
+msgid "What do you expect to happen? (Optional)"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:183
+msgid "What steps can you take to reproduce the bug? (Optional)"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:179
+msgid "What's the problem?"
+msgstr ""
+
+#: frontend/src/js/elements/feedback-button.js:321
+msgid "What's your idea?"
+msgstr ""
+
+#: views/settings.php:145
+msgid ""
+"When selecting a rating, users with this rating hidden will have your PFP, "
+"Banner, Wallpaper, Bio, and Comments hidden. <0>This will NOT hide your "
+"username, characters, or gallery.</0>"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumCategory.jsx:110
+msgid "Why not help out by hitting the Create Thread button? :3"
+msgstr ""
+
+#: templates/page/lumen.php:88 templates/page/lumen.php:311
+#: templates/page/lumen.php:527 views/home.php:254
 msgid "Wiki"
 msgstr ""
 
+#: php/Data/Wiki.php:127
+msgid "Wiki / {header}"
+msgstr ""
+
+#: php/Data/CharacterQuestionaire.php:105
+msgid "Write an answer first."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:1073
+msgid "You"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:19
+msgid "You already have a character with that handle."
+msgstr ""
+
+#: views/settings.php:276
+msgid ""
+"You can edit your email, password, and enable 2FA in your UNTONE Account "
+"settings"
+msgstr ""
+
+#: php/Data/Character.php:530
+msgid "You can only pin 8 posts."
+msgstr ""
+
 #: views/home.php:212
-msgid "you can watch my progress on the discord server (i don't talk too much there but all my commits go straight to a public channel lmao) and let me know what you think! if you don't use discord, feel free to email me at tanza@untone.uk as well!"
+msgid ""
+"you can watch my progress on the discord server (i don't talk too much there "
+"but all my commits go straight to a public channel lmao) and let me know "
+"what you think! if you don't use discord, feel free to email me at "
+"tanza@untone.uk as well!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumCreateThread.jsx:58
+msgid "You can't create new threads in {categoryName}."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:993
+msgid "You can't remove yourself, silly!"
+msgstr ""
+
+#: views/user.php:11
+msgid "You cannot currently view this user."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Forum/ForumHome.jsx:36
+msgid "You cannot post things in this category."
 msgstr ""
 
 #: views/post.php:26
 msgid "You cannot view this post"
 msgstr ""
 
-#: templates/page/lumen.php:279
-#: templates/page/lumen.php:356
+#: views/user.php:377
+msgid "You cannot view this user's bio."
+msgstr ""
+
+#: views/user.php:358
+msgid "You cannot view this user's comments section."
+msgstr ""
+
+#: frontend/src/js/views/user.js:213
+msgid "You don't have any characters yet!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:660
+msgid "You don't have any folders yet, make one below!"
+msgstr ""
+
+#: views/explore.php:50
+msgid "You hate dragons (for some reason)"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterPage.jsx:198
+msgid "You have {ratingLower} content hidden in your settings."
+msgstr ""
+
+#: views/post/invitebar.php:6
+msgid "You have been invited to join this post as an author!"
+msgstr ""
+
+#: views/user.php:387
+msgid "You haven't set a bio yet!"
+msgstr ""
+
+#: templates/page/lumen.php:278 templates/page/lumen.php:355
 msgid "You!"
 msgstr ""
 
-#: templates/page/lumen.php:284
-#: templates/page/lumen.php:361
+#: frontend/src/js/ui/notifications.js:231
+msgid "You're all caught up!"
+msgstr ""
+
+#: templates/page/lumen.php:57
+msgid "You've arrived from Anthera.me!"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Character/CharacterEditor.jsx:67
+#: php/Data/Character.php:180
+msgid "Your character needs a name."
+msgstr ""
+
+#: templates/page/lumen.php:283 templates/page/lumen.php:360
 msgid "Your Characters"
 msgstr ""
 
-#: templates/page/lumen.php:208
-#: templates/page/lumen.php:343
-#: templates/page/lumen.php:545
+#: frontend/src/js/react/components/islands/Editor/Inputs/ImageEditor.jsx:130
+msgid "Your image is too large for this."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:334
+msgid "Your images are still processing."
+msgstr ""
+
+#: views/settings.php:181
+msgid "Your Invites"
+msgstr ""
+
+#: templates/page/lumen.php:402
+msgid "Your Notifications"
+msgstr ""
+
+#: templates/page/lumen.php:542
+msgid "Your profile"
+msgstr ""
+
+#: templates/page/lumen.php:207 templates/page/lumen.php:342
+#: templates/page/lumen.php:544
 msgid "Your profile picture"
+msgstr ""
+
+#: frontend/src/js/utils/blacklist.js:36
+msgid "Your tag block list: {tags}"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:338
+msgid "Your video could not be processed, try uploading it again."
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:342
+msgid "Your video is still processing."
+msgstr ""
+
+#: frontend/src/js/utils/folderSorting.js:32
+msgid "Z to A"
 msgstr ""
