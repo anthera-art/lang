@@ -16,8 +16,11 @@ msgstr ""
 msgid "{user} replied to a comment"
 msgstr ""
 
-#. js-lingui-explicit-id
 #: frontend/src/js/utils/NotificationTypes.js:24
+#: frontend/src/js/elements/image-gallery-v3/themes/ig3-draftsItem.js:98
+#: views/post/types/image.php:100
+#: views/post/types/text.php:29
+#: views/post/types/text.php:39
 msgid "Comments"
 msgstr ""
 
@@ -52,8 +55,8 @@ msgstr ""
 msgid "{user} commented on your character"
 msgstr ""
 
-#. js-lingui-explicit-id
 #: frontend/src/js/utils/NotificationTypes.js:36
+#: frontend/src/js/react/components/islands/Forum/ForumCategory.jsx:116
 msgid "Replies"
 msgstr ""
 
@@ -89,8 +92,12 @@ msgstr ""
 msgid "{user} followed you"
 msgstr ""
 
-#. js-lingui-explicit-id
 #: frontend/src/js/utils/NotificationTypes.js:58
+#: frontend/src/js/elements/image-gallery-v3/themes/ig3-draftsItem.js:97
+#: frontend/src/js/utils/folderSorting.js:13
+#: frontend/src/js/utils/gallerySettingElements.js:14
+#: views/post/sidebar.php:30
+#: views/user.php:223
 msgid "Stars"
 msgstr ""
 
@@ -784,13 +791,6 @@ msgstr ""
 
 #: frontend/src/js/react/components/islands/Character/Refsheets.jsx:357
 msgid "Colours show up as swatches people can click to copy."
-msgstr ""
-
-#: frontend/src/js/elements/image-gallery-v3/themes/ig3-draftsItem.js:98
-#: views/post/types/image.php:100
-#: views/post/types/text.php:29
-#: views/post/types/text.php:39
-msgid "Comments"
 msgstr ""
 
 #: views/user.php:358
@@ -2455,7 +2455,6 @@ msgid "Remove"
 msgstr ""
 
 #: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:581
-#: frontend/src/js/react/components/islands/Editor/EditorBase.jsx:581
 msgid "Remove character"
 msgstr ""
 
@@ -2481,10 +2480,6 @@ msgstr ""
 
 #: frontend/src/js/react/components/islands/Forum/ForumThread.jsx:75
 msgid "Replied to post"
-msgstr ""
-
-#: frontend/src/js/react/components/islands/Forum/ForumCategory.jsx:116
-msgid "Replies"
 msgstr ""
 
 #: frontend/src/js/react/components/islands/Forum/ForumPost.jsx:98
@@ -2610,11 +2605,9 @@ msgid "Search for a user"
 msgstr ""
 
 #: views/wiki/home.php:7
-#: views/wiki/home.php:7
 msgid "Search the wiki"
 msgstr ""
 
-#: views/wiki.php:59
 #: views/wiki.php:59
 msgid "Search wiki pages"
 msgstr ""
@@ -2772,14 +2765,6 @@ msgstr ""
 
 #: views/post/toolbar.php:34
 msgid "Star this post"
-msgstr ""
-
-#: frontend/src/js/elements/image-gallery-v3/themes/ig3-draftsItem.js:97
-#: frontend/src/js/utils/folderSorting.js:13
-#: frontend/src/js/utils/gallerySettingElements.js:14
-#: views/post/sidebar.php:30
-#: views/user.php:223
-msgid "Stars"
 msgstr ""
 
 #: frontend/src/js/react/components/islands/Forum/ForumThread.jsx:141
