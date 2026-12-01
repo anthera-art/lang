@@ -1,0 +1,474 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-01 22:32+0000\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+
+#: views/home.php:234
+msgid ":3"
+msgstr ""
+
+#: views/user.php:286
+msgid "{count, plural, =0 {no followers} one {<0>#</0> follower} other {<0>#</0> followers}}"
+msgstr ""
+
+#: views/user.php:294
+msgid "{count, plural, =0 {no following} other {<0>#</0> following}}"
+msgstr ""
+
+#: views/user.php:553
+msgid "{name}'s Characters"
+msgstr ""
+
+#: views/user.php:505
+msgid "{name}'s Gallery"
+msgstr ""
+
+#: views/user.php:565
+msgid "{name}'s Stars"
+msgstr ""
+
+#: views/user.php:533
+msgid "{name}'s Uploads"
+msgstr ""
+
+#: views/home.php:26
+#: views/home.php:38
+#: views/home.php:63
+msgid "Anthera / the fluffiest furry art site around"
+msgstr ""
+
+#: views/home.php:130
+msgid "Anthera is a new furry social site dedicated to sharing art, videos, and more!"
+msgstr ""
+
+#: variables.php:6
+msgid "Art"
+msgstr ""
+
+#: views/home.php:145
+msgid "Ask questions, view changelogs, and chat with the community!"
+msgstr ""
+
+#: views/post/sidebar.php:53
+msgid "Authors"
+msgstr ""
+
+#: views/user.php:365
+msgid "Bio"
+msgstr ""
+
+#: views/post/sidebar.php:103
+#: views/user.php:218
+#: views/user.php:414
+msgid "Characters"
+msgstr ""
+
+#: views/home.php:151
+msgid "Check up on features, FAQ, rules, and more!"
+msgstr ""
+
+#: templates/page/lumen.php:427
+msgid "Close language picker"
+msgstr ""
+
+#: views/post/types/image.php:100
+#: views/post/types/text.php:29
+#: views/post/types/text.php:39
+msgid "Comments"
+msgstr ""
+
+#: views/home.php:175
+msgid "Community Guidelines"
+msgstr ""
+
+#: views/home.php:176
+msgid "Content Rules"
+msgstr ""
+
+#: views/post_upload.php:123
+msgid "Create Draft"
+msgstr ""
+
+#: templates/page/lumen.php:387
+msgid "Create Text Post"
+msgstr ""
+
+#: views/post/sidebar.php:14
+msgid "Created <0/>"
+msgstr ""
+
+#: variables.php:27
+msgid "Deleted (Moderated)"
+msgstr ""
+
+#: views/me_edit.php:190
+#: views/post/types/image.php:89
+msgid "Description"
+msgstr ""
+
+#: variables.php:28
+msgid "Draft"
+msgstr ""
+
+#: views/post/toolbar.php:49
+msgid "Edit Post"
+msgstr ""
+
+#: views/user.php:247
+msgid "Edit Profile"
+msgstr ""
+
+#: frontend/src/js/react/components/islands/Language/LanguagePicker.jsx:28
+msgid "Experimental"
+msgstr ""
+
+#: php/Data/Post.php:55
+msgid "Explicit"
+msgstr ""
+
+#: templates/page/lumen.php:308
+#: views/home.php:110
+#: views/home.php:250
+msgid "Explore"
+msgstr ""
+
+#: views/home.php:139
+msgid "Explore the art our community has uploaded and shared!"
+msgstr ""
+
+#: views/home.php:138
+msgid "Explore the site!"
+msgstr ""
+
+#: views/home.php:168
+msgid "Follow us on Bluesky"
+msgstr ""
+
+#: views/user.php:590
+msgid "Followers"
+msgstr ""
+
+#: views/user.php:584
+msgid "Following"
+msgstr ""
+
+#: views/user.php:226
+msgid "Follows You"
+msgstr ""
+
+#: templates/page/lumen.php:316
+msgid "Forum"
+msgstr ""
+
+#: views/home.php:156
+msgid "Frequently Asked Questions"
+msgstr ""
+
+#: views/user.php:217
+msgid "Gallery"
+msgstr ""
+
+#: views/post.php:244
+msgid "Go Back"
+msgstr ""
+
+#: views/home.php:157
+msgid "Got questions? We have answers! Maybe!"
+msgstr ""
+
+#: views/home.php:209
+msgid "hi! i'm tanza! i've been working on anthera since 2023 in my spare time, all the design, and development, has all been done by me!"
+msgstr ""
+
+#: templates/page/lumen.php:304
+#: views/user.php:215
+msgid "Home"
+msgstr ""
+
+#: views/home.php:210
+msgid "i'm hoping with my many new features and cool ideas i've put into this site over the years, it'll become a nice little community, or maybe something bigger!"
+msgstr ""
+
+#: views/home.php:211
+msgid "in the end, i made this for fun, i made this for the sillies who want to use it! i just hope you enjoy the site and give it a fair chance - things are still wonky and work in progress, but it's definitely getting somewhere"
+msgstr ""
+
+#: views/post.php:20
+msgid "It may have been removed."
+msgstr ""
+
+#: views/post_edit.php:19
+#: views/post.php:50
+msgid "It may have broken our terms or guidelines."
+msgstr ""
+
+#: views/home.php:99
+msgid "Join Anthera!"
+msgstr ""
+
+#: views/home.php:164
+msgid "Join our Discord"
+msgstr ""
+
+#: views/home.php:27
+#: views/home.php:39
+msgid "join our fun little community of floofers! :3"
+msgstr ""
+
+#: views/user.php:396
+msgid "joined <0/>"
+msgstr ""
+
+#: templates/page/lumen.php:426
+#: views/settings.php:41
+#: views/settings.php:226
+msgid "Language"
+msgstr ""
+
+#: views/home.php:184
+msgid "Latest posts from the community"
+msgstr ""
+
+#: templates/page/lumen.php:324
+#: templates/page/lumen.php:373
+msgid "Log Out"
+msgstr ""
+
+#: templates/page/lumen.php:288
+#: templates/page/lumen.php:365
+msgid "Manage Uploads and Drafts"
+msgstr ""
+
+#: php/Data/Post.php:54
+msgid "Mature"
+msgstr ""
+
+#: views/home.php:172
+msgid "More links:"
+msgstr ""
+
+#: templates/page/lumen.php:391
+msgid "New Character"
+msgstr ""
+
+#: views/home.php:174
+msgid "Our Roadmap"
+msgstr ""
+
+#: variables.php:31
+msgid "Pending Moderation"
+msgstr ""
+
+#: variables.php:11
+msgid "Photo"
+msgstr ""
+
+#: views/post_upload.php:118
+msgid "Please read the <0>Content Rules</0> and <1>Community Guidelines</1> before proceeding!"
+msgstr ""
+
+#: views/home.php:189
+msgid "Popular posts from the past 3 months"
+msgstr ""
+
+#: views/post/types/text.php:28
+msgid "Post"
+msgstr ""
+
+#: views/post/sidebar.php:8
+msgid "Posted <0/>"
+msgstr ""
+
+#: views/home.php:178
+msgid "Privacy Policy"
+msgstr ""
+
+#: variables.php:30
+msgid "Public"
+msgstr ""
+
+#: views/me_edit.php:39
+msgid "Publish"
+msgstr ""
+
+#: views/settings.php:194
+msgid "Rating"
+msgstr ""
+
+#: views/home.php:150
+msgid "Read the Wiki!"
+msgstr ""
+
+#: views/user.php:331
+msgid "Recent Uploads"
+msgstr ""
+
+#: views/home.php:253
+msgid "Roadmap"
+msgstr ""
+
+#: php/Data/Post.php:52
+msgid "Safe"
+msgstr ""
+
+#: templates/page/lumen.php:292
+#: templates/page/lumen.php:369
+#: views/me_edit.php:126
+msgid "Settings"
+msgstr ""
+
+#: views/home.php:131
+msgid "Share your artwork, photos, videos, and GIFs, create detailed profiles for your fursonas and characters, collaborate with friends as guest authors on your posts, and chat with the community on the forum!"
+msgstr ""
+
+#: views/home.php:240
+msgid "Sign Up / Log In"
+msgstr ""
+
+#: views/home.php:198
+msgid "smol thing:"
+msgstr ""
+
+#: views/post/sidebar.php:30
+#: views/user.php:219
+msgid "Stars"
+msgstr ""
+
+#: php/Data/Post.php:53
+msgid "Suggestive"
+msgstr ""
+
+#: views/home.php:205
+msgid "Tanza's Profile Picture"
+msgstr ""
+
+#: views/home.php:177
+msgid "Terms of Service"
+msgstr ""
+
+#: variables.php:21
+msgid "Text"
+msgstr ""
+
+#: views/home.php:213
+msgid "thanks!"
+msgstr ""
+
+#: views/home.php:93
+msgid "the fluffiest art site around!"
+msgstr ""
+
+#: views/post/sidebar.php:18
+msgid "This date is provided by the poster and may not represent the true creation date."
+msgstr ""
+
+#: views/post.php:20
+msgid "This post does not exist!"
+msgstr ""
+
+#: views/post_edit.php:19
+#: views/post.php:50
+msgid "This post has been removed"
+msgstr ""
+
+#: views/post.php:239
+msgid "This post is hidden by your blocklist."
+msgstr ""
+
+#: views/post.php:26
+msgid "This post is rated {rating}."
+msgstr ""
+
+#: variables.php:29
+msgid "Unlisted"
+msgstr ""
+
+#: templates/page/lumen.php:383
+msgid "Upload Image or Video"
+msgstr ""
+
+#: views/post/toolbar.php:11
+msgid "uploaded by <0>{names}</0>"
+msgstr ""
+
+#: views/user.php:216
+msgid "Uploads"
+msgstr ""
+
+#: views/user.php:6
+msgid "User does not exist"
+msgstr ""
+
+#: variables.php:16
+msgid "Video"
+msgstr ""
+
+#: views/post.php:243
+msgid "View Anyway"
+msgstr ""
+
+#: views/user.php:333
+msgid "View More"
+msgstr ""
+
+#: views/post/sidebar.php:140
+msgid "View more from {name}"
+msgstr ""
+
+#: views/home.php:105
+#: views/home.php:245
+msgid "View Your Profile!"
+msgstr ""
+
+#: views/post/sidebar.php:34
+msgid "Views"
+msgstr ""
+
+#: views/home.php:144
+msgid "Visit the Forum!"
+msgstr ""
+
+#: views/home.php:208
+msgid "wasn't sure where to put this, so here it is >:3"
+msgstr ""
+
+#: views/home.php:133
+msgid "We're constantly focused on developing new features and unique functionalities for Anthera, I hope you'll consider joining! :3"
+msgstr ""
+
+#: views/home.php:129
+msgid "Welcome to Anthera!"
+msgstr ""
+
+#: templates/page/lumen.php:312
+#: views/home.php:254
+msgid "Wiki"
+msgstr ""
+
+#: views/home.php:212
+msgid "you can watch my progress on the discord server (i don't talk too much there but all my commits go straight to a public channel lmao) and let me know what you think! if you don't use discord, feel free to email me at tanza@untone.uk as well!"
+msgstr ""
+
+#: views/post.php:26
+msgid "You cannot view this post"
+msgstr ""
+
+#: templates/page/lumen.php:279
+#: templates/page/lumen.php:356
+msgid "You!"
+msgstr ""
+
+#: templates/page/lumen.php:284
+#: templates/page/lumen.php:361
+msgid "Your Characters"
+msgstr ""
+
+#: templates/page/lumen.php:208
+#: templates/page/lumen.php:343
+#: templates/page/lumen.php:545
+msgid "Your profile picture"
+msgstr ""
